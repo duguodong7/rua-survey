@@ -61,3 +61,20 @@ footer{border-top:1px solid var(--rule);border-bottom:0;padding-bottom:2.1rem}
 @media(max-width:880px){.hero{display:block;padding:1.65rem 0}.hero p{max-width:100%}.hero figure{margin-top:1.35rem}header{padding:1rem 0}article section{padding:2.25rem 0}body{font-size:1rem}.hero h2{font-size:1.38rem}h1{font-size:clamp(2rem,6.7vw,3.15rem)}.leadnav{font-size:.94rem;gap:.4rem 1rem}}
 @media(max-width:610px){header{gap:.5rem}td,th{padding:.7rem .35rem;font-size:.94rem}td:first-child{white-space:normal;overflow-wrap:anywhere}td:nth-child(2){font-size:.87rem}table{table-layout:fixed}th:first-child{width:27%}th:nth-child(2){width:16%}.brand{font-size:.96rem;padding-left:.8rem}.hero p+p{margin-top:.55rem}li{gap:.4rem}li div{min-width:0;overflow-wrap:anywhere}footer{font-size:.92rem}footer span{max-width:72%}}
 @media print{header,footer,nav{display:none}body{background:white}figure,tr{break-inside:avoid}}
+
+.wide{width:min(1100px,90vw);position:relative;left:50%;transform:translateX(-50%);margin-top:1.55rem}
+.wide img{box-shadow:0 5px 24px #1b4c4110;background:white}
+.wide figcaption{text-align:right;margin:.5rem .15rem 0;font-size:.92rem}
+.routes{margin:1rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:1.1rem 2rem}
+.routes dt{font-weight:680}.routes dd{margin:0}
+.newpapers{margin-top:1.25rem}.newpapers li{padding:1.1rem 0}.newpapers p{margin-top:.45rem;font-size:1rem}
+.newpapers span{margin-left:1rem;font-size:.88rem;color:var(--sea)}
+@media(max-width:610px){.routes{display:block}.routes dt{margin:.8rem 0 .1rem}.newpapers small{overflow-wrap:anywhere}.wide{margin-top:1.2rem}.wide figcaption{text-align:left}}
+
+.maplinks{border-top:1px solid var(--rule);margin-top:1.3rem}
+.maplinks summary{padding:1rem 0 .35rem;cursor:pointer;font-weight:650;color:var(--sea)}
+.maplinks>div{display:grid;grid-template-columns:1fr 1fr;gap:0 2.25rem}
+.maplinks h3{font-size:1.12rem;margin:.95rem 0 .6rem}
+.maplinks li{font-size:.94rem;line-height:1.4;padding:.58rem 0}
+.maplinks li>a{font-weight:650}
+@media(max-width:740px){.maplinks>div{grid-template-columns:1fr}}
