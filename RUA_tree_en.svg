@@ -619,76 +619,48 @@
 <text x="1566" y="1292.5" font-family="Arial,Liberation Sans,sans-serif" font-size="27.5" font-weight="700" text-anchor="end" fill="#99401B">FlashRUA 7B</text>
 </a>
 <text x="1060" y="1292.5" font-family="Arial,Liberation Sans,sans-serif" font-size="28.3" font-weight="400" text-anchor="start" fill="#243B4C">Interrupted queue item</text>
-<path d="M15 1320 C477.2 1320 1232.72 1320 1569 1320 C1574.5 1320 1579 1324.5 1579 1330 C1579 1364.65 1579 1381.75 1579 1405 C1579 1410.5 1574.5 1415 1569 1415 C1185.5 1415 429.98 1415 15 1415 C9.5 1415 5 1410.5 5 1405 C5 1389.35 5 1342.8 5 1330 C5 1324.5 9.5 1320 15 1320 Z" fill="#EDF3F8" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="25" y="1378" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#182F45">Decision prefix</text>
-<path d="M263 1368 L292 1368 L292 1347 L324 1347" fill="none" stroke="#182F45" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"/>
-<path d="M292 1368 L292 1388 L324 1388" fill="none" stroke="#182F45" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"/>
-<path d="M288 1368 C288 1365.791 289.791 1364 292 1364 C294.209 1364 296 1365.791 296 1368 C296 1370.209 294.209 1372 292 1372 C289.791 1372 288 1370.209 288 1368 Z" fill="#182F45" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
-<a target="_blank" href="https://arxiv.org/html/2612.06021v3"><title>Fast-RUA</title>
-<text x="348" y="1356" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#182F45">Fast-RUA</text>
-</a>
-<g transform="translate(498 1347) rotate(0.0) scale(1)">
-<path d="M0 0 C13.5 0 37.8 0 47.95 0" fill="none" stroke="#577084" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
-<g transform="translate(54.0 0) rotate(0) scale(0.6875)">
-<path d="M0 0 C-5 -4 -13 -8 -17 -8 C-13 -2 -14 3 -17 8 C-10 6 -3 2 0 0 Z" fill="#577084" stroke="#577084" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
-</g>
-</g>
-<text x="575" y="1356" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">Terminal success</text>
-<a target="_blank" href="https://arxiv.org/html/2610.40799v3"><title>CaPtain</title>
-<text x="348" y="1397" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#182F45">CaPtain</text>
-</a>
-<g transform="translate(498 1388) rotate(0.0) scale(1)">
-<path d="M0 0 C13.5 0 37.8 0 47.95 0" fill="none" stroke="#577084" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
-<g transform="translate(54.0 0) rotate(0) scale(0.6875)">
-<path d="M0 0 C-5 -4 -13 -8 -17 -8 C-13 -2 -14 3 -17 8 C-10 6 -3 2 0 0 Z" fill="#577084" stroke="#577084" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
-</g>
-</g>
-<text x="575" y="1397" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">Progress per request</text>
-<path d="M900 1334 L900 1400" fill="none" stroke="#98B4C9" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
-<text x="1240" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#182F45">Of six SFT + RL policies trained on prefixes,</text>
-<text x="1240" y="1395" font-family="Arial,Liberation Sans,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#182F45">three report local credit adjustments.</text>
-<path d="M13 1427 C477.2 1427 1232.72 1427 1571 1427 C1575.4 1427 1579 1430.6 1579 1435 C1579 1452.85 1579 1462.75 1579 1474 C1579 1478.4 1575.4 1482 1571 1482 C1185.5 1482 429.98 1482 13 1482 C8.6 1482 5 1478.4 5 1474 C5 1467.15 5 1440.2 5 1435 C5 1430.6 8.6 1427 13 1427 Z" fill="#EDE8FA" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="26" y="1464" font-family="Arial,Liberation Sans,sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#594B80">Policy output</text>
+<path d="M13 1320 C477.2 1320 1232.72 1320 1571 1320 C1575.4 1320 1579 1323.6 1579 1328 C1579 1345.85 1579 1355.75 1579 1367 C1579 1371.4 1575.4 1375 1571 1375 C1185.5 1375 429.98 1375 13 1375 C8.6 1375 5 1371.4 5 1367 C5 1360.15 5 1333.2 5 1328 C5 1323.6 8.6 1320 13 1320 Z" fill="#EDE8FA" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="26" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#594B80">Policy output</text>
 <a target="_blank" href="https://arxiv.org/html/2612.21840v1"><title>TurboRUA</title>
-<text x="263" y="1464" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#594B80">TurboRUA</text>
+<text x="263" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#594B80">TurboRUA</text>
 </a>
-<g transform="translate(414.97265625 1454) rotate(0.0) scale(1)">
+<g transform="translate(414.97265625 1347) rotate(0.0) scale(1)">
 <path d="M0 0 C9 0 25.2 0 30.5 0" fill="none" stroke="#594B80" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
 <g transform="translate(36.0 0) rotate(0) scale(0.625)">
 <path d="M0 0 C-5 -4 -13 -8 -17 -8 C-13 -2 -14 3 -17 8 C-10 6 -3 2 0 0 Z" fill="#594B80" stroke="#594B80" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
 </g>
 </g>
-<text x="464.97265625" y="1464" font-family="Arial,Liberation Sans,sans-serif" font-size="27.02094897045658" font-weight="400" text-anchor="start" fill="#243B4C">Pose delta in JSON</text>
+<text x="464.97265625" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="27.02094897045658" font-weight="400" text-anchor="start" fill="#243B4C">Pose delta in JSON</text>
 <a target="_blank" href="https://arxiv.org/html/2612.40976v1#S2.SS2"><title>ETA0</title>
-<text x="728" y="1464" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#594B80">ETA0</text>
+<text x="728" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#594B80">ETA0</text>
 </a>
-<g transform="translate(811.572265625 1454) rotate(0.0) scale(1)">
+<g transform="translate(811.572265625 1347) rotate(0.0) scale(1)">
 <path d="M0 0 C9 0 25.2 0 30.5 0" fill="none" stroke="#594B80" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
 <g transform="translate(36.0 0) rotate(0) scale(0.625)">
 <path d="M0 0 C-5 -4 -13 -8 -17 -8 C-13 -2 -14 3 -17 8 C-10 6 -3 2 0 0 Z" fill="#594B80" stroke="#594B80" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
 </g>
 </g>
-<text x="861.572265625" y="1464" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">JSON tool call</text>
+<text x="861.572265625" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">JSON tool call</text>
 <a target="_blank" href="https://arxiv.org/html/2612.18627v1#S10.SS2"><title>Lento</title>
-<text x="1136" y="1464" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#594B80">Lento</text>
+<text x="1136" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#594B80">Lento</text>
 </a>
-<g transform="translate(1224.20703125 1454) rotate(0.0) scale(1)">
+<g transform="translate(1224.20703125 1347) rotate(0.0) scale(1)">
 <path d="M0 0 C9 0 25.2 0 30.5 0" fill="none" stroke="#594B80" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
 <g transform="translate(36.0 0) rotate(0) scale(0.625)">
 <path d="M0 0 C-5 -4 -13 -8 -17 -8 C-13 -2 -14 3 -17 8 C-10 6 -3 2 0 0 Z" fill="#594B80" stroke="#594B80" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
 </g>
 </g>
-<text x="1274.20703125" y="1464" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">Python code</text>
+<text x="1274.20703125" y="1357" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">Python code</text>
 <g id="queue-illustration" transform="translate(0 0) rotate(0) scale(1)">
-<path d="M15 1494 C477.2 1494 1232.72 1494 1569 1494 C1574.5 1494 1579 1498.5 1579 1504 C1579 1638.76 1579 1694.2 1579 1792 C1579 1797.5 1574.5 1802 1569 1802 C1185.5 1802 429.98 1802 15 1802 C9.5 1802 5 1797.5 5 1792 C5 1718.84 5 1567.92 5 1504 C5 1498.5 9.5 1494 15 1494 Z" fill="#FCFDFE" stroke="#A8BDCB" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
-<text x="28" y="1533" font-family="Georgia,Times New Roman,serif" font-size="33" font-weight="700" text-anchor="start" fill="#182F45">One reply, three proposed actions</text>
+<path d="M15 1387 C477.2 1387 1232.72 1387 1569 1387 C1574.5 1387 1579 1391.5 1579 1397 C1579 1582.05 1579 1656.75 1579 1792 C1579 1797.5 1574.5 1802 1569 1802 C1185.5 1802 429.98 1802 15 1802 C9.5 1802 5 1797.5 5 1792 C5 1689.95 5 1486.6 5 1397 C5 1391.5 9.5 1387 15 1387 Z" fill="#FCFDFE" stroke="#A8BDCB" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<text x="28" y="1426" font-family="Georgia,Times New Roman,serif" font-size="33" font-weight="700" text-anchor="start" fill="#182F45">One reply queues three actions. The robot executes two.</text>
 <a target="_blank" href="https://arxiv.org/html/2612.13580v4"><title>FlashRUA 7B</title>
-<text x="1550" y="1532" font-family="Arial,Liberation Sans,sans-serif" font-size="27.5" font-weight="700" text-anchor="end" fill="#182F45">FlashRUA 7B</text>
+<text x="1550" y="1425" font-family="Arial,Liberation Sans,sans-serif" font-size="27.5" font-weight="700" text-anchor="end" fill="#182F45">FlashRUA 7B</text>
 </a>
-<text x="1339" y="1532" font-family="Arial,Liberation Sans,sans-serif" font-size="26.6" font-weight="400" text-anchor="end" fill="#205B8A">Illustration based on</text>
-<path d="M27 1547 L1554 1547" fill="none" stroke="#BFCFD5" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.75"/>
-<text x="29" y="1614" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="700" text-anchor="start" fill="#182F45">Action queue</text>
-<g id="queue-0" transform="translate(403 1605) rotate(0) scale(0.83)">
+<text x="1339" y="1425" font-family="Arial,Liberation Sans,sans-serif" font-size="26.6" font-weight="400" text-anchor="end" fill="#205B8A">Example based on</text>
+<path d="M27 1440 L1554 1440" fill="none" stroke="#BFCFD5" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.75"/>
+<text x="29" y="1507" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="700" text-anchor="start" fill="#182F45">Model output</text>
+<g id="queue-0" transform="translate(403 1498) rotate(0) scale(0.83)">
 <path d="M-76 37 L77 37" fill="none" stroke="#8FA1B3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
 <path d="M-37 -59 C-32.6 -59 -19.16 -59 -17 -59 C-14.8 -59 -13 -57.2 -13 -55 C-13 -50.54 -13 -47.3 -13 -45 C-13 -42.8 -14.8 -41 -17 -41 C-20 -41 -33.44 -41 -37 -41 C-39.2 -41 -41 -42.8 -41 -45 C-41 -45.86 -41 -54.68 -41 -55 C-41 -57.2 -39.2 -59 -37 -59 Z" fill="#819AAB" stroke="#243B4F" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"/>
 <path d="M-51 -49 C-38.6 -49 -10.76 -49 -3 -49 C-0.25 -49 2 -46.75 2 -44 C2 -38.66 2 -34.7 2 -32 C2 -29.25 -0.25 -27 -3 -27 C-12.5 -27 -40.34 -27 -51 -27 C-53.75 -27 -56 -29.25 -56 -32 C-56 -32.94 -56 -43.72 -56 -44 C-56 -46.75 -53.75 -49 -51 -49 Z" fill="#FFF9E6" stroke="#243B4F" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
@@ -716,8 +688,8 @@
 </g>
 </g>
 </g>
-<text x="483" y="1613" font-family="Arial,Liberation Sans,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#243B4C">Approach</text>
-<g id="queue-1" transform="translate(836 1605) rotate(0) scale(0.83)">
+<text x="483" y="1506" font-family="Arial,Liberation Sans,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#243B4C">Approach</text>
+<g id="queue-1" transform="translate(836 1498) rotate(0) scale(0.83)">
 <path d="M-76 37 L77 37" fill="none" stroke="#8FA1B3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
 <path d="M-37 -59 C-32.6 -59 -19.16 -59 -17 -59 C-14.8 -59 -13 -57.2 -13 -55 C-13 -50.54 -13 -47.3 -13 -45 C-13 -42.8 -14.8 -41 -17 -41 C-20 -41 -33.44 -41 -37 -41 C-39.2 -41 -41 -42.8 -41 -45 C-41 -45.86 -41 -54.68 -41 -55 C-41 -57.2 -39.2 -59 -37 -59 Z" fill="#819AAB" stroke="#243B4F" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"/>
 <path d="M-51 -49 C-38.6 -49 -10.76 -49 -3 -49 C-0.25 -49 2 -46.75 2 -44 C2 -38.66 2 -34.7 2 -32 C2 -29.25 -0.25 -27 -3 -27 C-12.5 -27 -40.34 -27 -51 -27 C-53.75 -27 -56 -29.25 -56 -32 C-56 -32.94 -56 -43.72 -56 -44 C-56 -46.75 -53.75 -49 -51 -49 Z" fill="#FFF9E6" stroke="#243B4F" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
@@ -742,8 +714,8 @@
 <path d="M0 -22 L10 -12" fill="none" stroke="#9B3E25" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1"/>
 <path d="M0 -12 L10 -22" fill="none" stroke="#9B3E25" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1"/>
 </g>
-<text x="916" y="1613" font-family="Arial,Liberation Sans,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#243B4C">Close</text>
-<g id="queue-2" transform="translate(1268 1605) rotate(0) scale(0.83)">
+<text x="916" y="1506" font-family="Arial,Liberation Sans,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#243B4C">Close</text>
+<g id="queue-2" transform="translate(1268 1498) rotate(0) scale(0.83)">
 <path d="M-76 37 L77 37" fill="none" stroke="#8FA1B3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/>
 <path d="M-8 -45 L-8 -12" fill="none" stroke="#8897A5" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" stroke-dasharray="5 5"/>
 <path d="M8 -45 L8 -12" fill="none" stroke="#8897A5" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" stroke-dasharray="5 5"/>
@@ -759,36 +731,42 @@
 <path d="M-19 -21 L-19 1 L19 1 L19 -21" fill="none" stroke="#8897A5" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.9" stroke-dasharray="5 4"/>
 <path d="M19 -19 C39 -27 38 -5 19 -5" fill="none" stroke="#8897A5" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 4"/>
 </g>
-<text x="1348" y="1613" font-family="Arial,Liberation Sans,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#66778A">Lift</text>
-<g transform="translate(636 1602) rotate(0.0) scale(1)">
+<text x="1348" y="1506" font-family="Arial,Liberation Sans,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#66778A">Lift</text>
+<g transform="translate(636 1495) rotate(0.0) scale(1)">
 <path d="M0 0 C32 0 89.6 0 120.85 0" fill="none" stroke="#182F45" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1"/>
 <g transform="translate(128.0 0) rotate(0) scale(0.8125)">
 <path d="M0 0 C-5 -4 -13 -8 -17 -8 C-13 -2 -14 3 -17 8 C-10 6 -3 2 0 0 Z" fill="#182F45" stroke="#182F45" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
 </g>
 </g>
-<path d="M1058 1602 L1182 1602" fill="none" stroke="#8095A7" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1" stroke-dasharray="8 9"/>
-<g transform="translate(1187 1602) rotate(0) scale(0.75)">
+<path d="M1058 1495 L1182 1495" fill="none" stroke="#8095A7" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1" stroke-dasharray="8 9"/>
+<g transform="translate(1187 1495) rotate(0) scale(0.75)">
 <path d="M0 0 C-5 -4 -13 -8 -17 -8 C-13 -2 -14 3 -17 8 C-10 6 -3 2 0 0 Z" fill="#8095A7" stroke="#8095A7" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"/>
 </g>
-<path d="M1080 1592 L1080 1612" fill="none" stroke="#AE4629" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.4"/>
-<path d="M13 1648 C479.2 1648 1229.92 1648 1571 1648 C1572.65 1648 1574 1649.35 1574 1651 C1574 1670.09 1574 1678.55 1574 1692 C1574 1693.65 1572.65 1695 1571 1695 C1183 1695 432.28 1695 13 1695 C11.35 1695 10 1693.65 10 1692 C10 1682.31 10 1659.28 10 1651 C10 1649.35 11.35 1648 13 1648 Z" fill="#E8F1F9" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="27" y="1681" font-family="Arial,Liberation Sans,sans-serif" font-size="28.4" font-weight="700" text-anchor="start" fill="#205B8A">Execution</text>
-<text x="491" y="1681" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Completed</text>
-<text x="924" y="1681" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Stopped after a miss</text>
-<path d="M1156 1648 C1274.4 1648 1470.24 1648 1556 1648 C1558.2 1648 1560 1649.8 1560 1652 C1560 1670.09 1560 1678.55 1560 1691 C1560 1693.2 1558.2 1695 1556 1695 C1458 1695 1262.16 1695 1156 1695 C1153.8 1695 1152 1693.2 1152 1691 C1152 1682.31 1152 1659.28 1152 1652 C1152 1649.8 1153.8 1648 1156 1648 Z" fill="#CCDFEE" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="1356" y="1681" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="700" text-anchor="middle" fill="#205B8A">Never executed</text>
-<path d="M13 1697 C479.2 1697 1229.92 1697 1571 1697 C1572.65 1697 1574 1698.35 1574 1700 C1574 1719.09 1574 1727.55 1574 1741 C1574 1742.65 1572.65 1744 1571 1744 C1183 1744 432.28 1744 13 1744 C11.35 1744 10 1742.65 10 1741 C10 1731.31 10 1708.28 10 1700 C10 1698.35 11.35 1697 13 1697 Z" fill="#E4F6EF" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="27" y="1730" font-family="Arial,Liberation Sans,sans-serif" font-size="28.4" font-weight="700" text-anchor="start" fill="#086358">SFT target</text>
-<text x="491" y="1730" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Included</text>
-<text x="924" y="1730" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Included</text>
-<path d="M1156 1697 C1274.4 1697 1470.24 1697 1556 1697 C1558.2 1697 1560 1698.8 1560 1701 C1560 1719.09 1560 1727.55 1560 1740 C1560 1742.2 1558.2 1744 1556 1744 C1458 1744 1262.16 1744 1156 1744 C1153.8 1744 1152 1742.2 1152 1740 C1152 1731.31 1152 1708.28 1152 1701 C1152 1698.8 1153.8 1697 1156 1697 Z" fill="#BAE9D9" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="1356" y="1730" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="700" text-anchor="middle" fill="#086358">Still included</text>
-<path d="M13 1746 C479.2 1746 1229.92 1746 1571 1746 C1572.65 1746 1574 1747.35 1574 1749 C1574 1768.09 1574 1776.55 1574 1790 C1574 1791.65 1572.65 1793 1571 1793 C1183 1793 432.28 1793 13 1793 C11.35 1793 10 1791.65 10 1790 C10 1780.31 10 1757.28 10 1749 C10 1747.35 11.35 1746 13 1746 Z" fill="#FCF1E6" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="27" y="1779" font-family="Arial,Liberation Sans,sans-serif" font-size="28.4" font-weight="700" text-anchor="start" fill="#99401B">RL credit</text>
-<text x="491" y="1779" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Turn advantage</text>
-<path d="M724 1746 C842.4 1746 1038.24 1746 1124 1746 C1126.2 1746 1128 1747.8 1128 1750 C1128 1768.09 1128 1776.55 1128 1789 C1128 1791.2 1126.2 1793 1124 1793 C1026 1793 830.16 1793 724 1793 C721.8 1793 720 1791.2 720 1789 C720 1780.31 720 1757.28 720 1750 C720 1747.8 721.8 1746 724 1746 Z" fill="#FFD9B8" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-<text x="924" y="1779" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="700" text-anchor="middle" fill="#99401B">Item penalty</text>
-<text x="1356" y="1779" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Turn advantage</text>
+<path d="M1080 1485 L1080 1505" fill="none" stroke="#AE4629" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.4"/>
+<path d="M13 1541 C479.2 1541 1229.92 1541 1571 1541 C1572.65 1541 1574 1542.35 1574 1544 C1574 1563.09 1574 1571.55 1574 1585 C1574 1586.65 1572.65 1588 1571 1588 C1183 1588 432.28 1588 13 1588 C11.35 1588 10 1586.65 10 1585 C10 1575.31 10 1552.28 10 1544 C10 1542.35 11.35 1541 13 1541 Z" fill="#E8F1F9" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="27" y="1574" font-family="Arial,Liberation Sans,sans-serif" font-size="28.4" font-weight="700" text-anchor="start" fill="#205B8A">Execution</text>
+<text x="491" y="1574" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Reached the cup</text>
+<text x="924" y="1574" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Missed the cup and stopped</text>
+<path d="M1156 1541 C1274.4 1541 1470.24 1541 1556 1541 C1558.2 1541 1560 1542.8 1560 1545 C1560 1563.09 1560 1571.55 1560 1584 C1560 1586.2 1558.2 1588 1556 1588 C1458 1588 1262.16 1588 1156 1588 C1153.8 1588 1152 1586.2 1152 1584 C1152 1575.31 1152 1552.28 1152 1545 C1152 1542.8 1153.8 1541 1156 1541 Z" fill="#CCDFEE" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="1356" y="1574" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="700" text-anchor="middle" fill="#205B8A">Skipped</text>
+<path d="M13 1590 C479.2 1590 1229.92 1590 1571 1590 C1572.65 1590 1574 1591.35 1574 1593 C1574 1612.09 1574 1620.55 1574 1634 C1574 1635.65 1572.65 1637 1571 1637 C1183 1637 432.28 1637 13 1637 C11.35 1637 10 1635.65 10 1634 C10 1624.31 10 1601.28 10 1593 C10 1591.35 11.35 1590 13 1590 Z" fill="#E4F6EF" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="27" y="1623" font-family="Arial,Liberation Sans,sans-serif" font-size="28.4" font-weight="700" text-anchor="start" fill="#086358">SFT targets</text>
+<text x="491" y="1623" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Imitate the approach</text>
+<text x="924" y="1623" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="400" text-anchor="middle" fill="#243B4C">Imitate the grasp command</text>
+<path d="M1156 1590 C1274.4 1590 1470.24 1590 1556 1590 C1558.2 1590 1560 1591.8 1560 1594 C1560 1612.09 1560 1620.55 1560 1633 C1560 1635.2 1558.2 1637 1556 1637 C1458 1637 1262.16 1637 1156 1637 C1153.8 1637 1152 1635.2 1152 1633 C1152 1624.31 1152 1601.28 1152 1594 C1152 1591.8 1153.8 1590 1156 1590 Z" fill="#BAE9D9" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="1356" y="1623" font-family="Arial,Liberation Sans,sans-serif" font-size="28.8" font-weight="700" text-anchor="middle" fill="#086358">Still imitate the lift</text>
+<path d="M13 1639 C479.2 1639 1229.92 1639 1571 1639 C1572.65 1639 1574 1640.35 1574 1642 C1574 1661.09 1574 1669.55 1574 1683 C1574 1684.65 1572.65 1686 1571 1686 C1183 1686 432.28 1686 13 1686 C11.35 1686 10 1684.65 10 1683 C10 1673.31 10 1650.28 10 1642 C10 1640.35 11.35 1639 13 1639 Z" fill="#FCF1E6" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="27" y="1672" font-family="Arial,Liberation Sans,sans-serif" font-size="28.4" font-weight="700" text-anchor="start" fill="#99401B">RL advantage</text>
+<text x="491" y="1672" font-family="Arial,Liberation Sans,sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#243B4C">+1</text>
+<path d="M724 1639 C842.4 1639 1038.24 1639 1124 1639 C1126.2 1639 1128 1640.8 1128 1643 C1128 1661.09 1128 1669.55 1128 1682 C1128 1684.2 1126.2 1686 1124 1686 C1026 1686 830.16 1686 724 1686 C721.8 1686 720 1684.2 720 1682 C720 1673.31 720 1650.28 720 1643 C720 1640.8 721.8 1639 724 1639 Z" fill="#FFD9B8" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="924" y="1672" font-family="Arial,Liberation Sans,sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#99401B">−0.1</text>
+<text x="1356" y="1672" font-family="Arial,Liberation Sans,sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#243B4C">+1</text>
+<path d="M30 1707 C48.4 1707 85.84 1707 98 1707 C100.75 1707 103 1709.25 103 1712 C103 1723.92 103 1730.4 103 1738 C103 1740.75 100.75 1743 98 1743 C83.5 1743 46.06 1743 30 1743 C27.25 1743 25 1740.75 25 1738 C25 1733.28 25 1715.64 25 1712 C25 1709.25 27.25 1707 30 1707 Z" fill="#D9F3EC" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="64" y="1735" font-family="Arial,Liberation Sans,sans-serif" font-size="26.5" font-weight="700" text-anchor="middle" fill="#086358">SFT</text>
+<text x="120" y="1735" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">The model imitates all three commands in the demonstration, including the skipped lift.</text>
+<path d="M30 1752 C48.4 1752 85.84 1752 98 1752 C100.75 1752 103 1754.25 103 1757 C103 1768.92 103 1775.4 103 1783 C103 1785.75 100.75 1788 98 1788 C83.5 1788 46.06 1788 30 1788 C27.25 1788 25 1785.75 25 1783 C25 1778.28 25 1760.64 25 1757 C25 1754.25 27.25 1752 30 1752 Z" fill="#FFE9D0" stroke="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="64" y="1780" font-family="Arial,Liberation Sans,sans-serif" font-size="26.5" font-weight="700" text-anchor="middle" fill="#99401B">RL</text>
+<text x="120" y="1780" font-family="Arial,Liberation Sans,sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#243B4C">Assume a turn advantage of +1. Only the command that stopped the queue gets a penalty.</text>
 </g>
 <text x="792" y="1846" font-family="Arial,Liberation Sans,sans-serif" font-size="26.8" font-weight="400" text-anchor="middle" fill="#577084">* Examples outside the 23 configurations. Each leaf shows one use of a method.</text>
 </svg>
