@@ -28,10 +28,11 @@ h1{font-size:clamp(2.1rem,4.45vw,3.95rem);margin:clamp(1.6rem,3.3vw,2.85rem) 0 .
 .leadnav{justify-content:flex-start;font-size:.98rem;font-weight:600;gap:.35rem 1.6rem}
 .hero{display:grid;grid-template-columns:41fr 57fr;gap:4.5%;align-items:center;padding:2rem 0 2.5rem}
 .hero h2{font-size:clamp(1.43rem,2.1vw,1.8rem);line-height:1.27;margin-bottom:1rem}
-.hero p{max-width:49ch}.hero p+p{margin-top:.85rem}
+.hero p+p{margin-top:.85rem}
 img{display:block;width:100%;height:auto;border-radius:9px}
 figure a{display:block}
-.hero img{box-shadow:0 9px 33px #22423c09}
+.hero>div>p{max-width:64ch}
+#queue h3{font-size:1.25rem;margin-top:1.8rem;line-height:1.35}
 
 
 article{max-width:840px;margin:auto}
@@ -58,7 +59,7 @@ li a{font-weight:600}li>a{font-size:.9rem;font-weight:500;white-space:nowrap}
 
 footer{border-top:1px solid var(--rule);border-bottom:0;padding-bottom:2.1rem}
 :lang(zh) h2{line-height:1.4;letter-spacing:0}
-@media(max-width:880px){.hero{display:block;padding:1.65rem 0}.hero p{max-width:100%}.hero figure{margin-top:1.35rem}header{padding:1rem 0}article section{padding:2.25rem 0}body{font-size:1rem}.hero h2{font-size:1.38rem}h1{font-size:clamp(2rem,6.7vw,3.15rem)}.leadnav{font-size:.94rem;gap:.4rem 1rem}}
+@media(max-width:880px){.hero{display:block;padding:1.65rem 0}.hero>div>p{max-width:100%}header{padding:1rem 0}article section{padding:2.25rem 0}body{font-size:1rem}.hero h2{font-size:1.38rem}h1{font-size:clamp(2rem,6.7vw,3.15rem)}.leadnav{font-size:.94rem;gap:.4rem 1rem}}
 @media(max-width:610px){header{gap:.5rem}td,th{padding:.7rem .35rem;font-size:.94rem}td:first-child{white-space:normal;overflow-wrap:anywhere}td:nth-child(2){font-size:.87rem}table{table-layout:fixed}th:first-child{width:27%}th:nth-child(2){width:16%}.brand{font-size:.96rem;padding-left:.8rem}.hero p+p{margin-top:.55rem}li{gap:.4rem}li div{min-width:0;overflow-wrap:anywhere}footer{font-size:.92rem}footer span{max-width:72%}}
 @media print{header,footer,nav{display:none}body{background:white}figure,tr{break-inside:avoid}}
 
